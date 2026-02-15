@@ -680,7 +680,7 @@
 
             <div class="input-group">
                 <input type="number" class="bet-input" placeholder="AMOUNT" id="betAmount">
-                <span style="color: var(--accent-gold); font-family: var(--font-pixel);">$CLAW</span>
+                <span style="color: var(--accent-gold); font-family: var(--font-pixel);">$ClawFight</span>
             </div>
         </section>
 
@@ -775,7 +775,7 @@
             div.style.fontFamily = 'var(--font-pixel)';
             div.style.color = 'var(--accent-gold)';
             div.id = 'balance-display';
-            div.innerHTML = `BANK: ${STATE.balanceCLAW} $CLAW`;
+            div.innerHTML = `BANK: ${STATE.balanceCLAW} $ClawFight`;
             document.body.appendChild(div);
             ui.balanceDisplay = div;
         }
@@ -783,7 +783,7 @@
         function updateUI() {
             if (ui.balanceDisplay) {
                 ui.balanceDisplay.innerHTML = `
-                    <div>BANK: ${STATE.balanceCLAW} $CLAW</div>
+                    <div>BANK: ${STATE.balanceCLAW} $ClawFight</div>
                     <div style="font-size: 10px; color: #aaa; margin-top: 5px;">
                         ${STATE.walletAddress ? 'SOL: ' + STATE.balanceSOL.toFixed(3) : 'WALLET NOT CONNECTED'}
                     </div>
@@ -948,9 +948,9 @@
                     const odds = winnerTeam === 'RED' ? 2.45 : 1.80;
                     const winAmount = Math.floor(STATE.currentBet.amount * odds);
                     STATE.balanceCLAW += winAmount;
-                    alert(`YOU WON ${winAmount} $CLAW!`);
+                    alert(`YOU WON ${winAmount} $ClawFight!`);
                 } else {
-                    alert(`YOU LOST ${STATE.currentBet.amount} $CLAW...`);
+                    alert(`YOU LOST ${STATE.currentBet.amount} $ClawFight...`);
                 }
                 STATE.currentBet = null;
             }
